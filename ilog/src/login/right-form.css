@@ -1,0 +1,85 @@
+/* ... código CSS anterior ... */
+
+form {
+  margin-top: 80px;
+}
+
+.form-group {
+  margin-bottom: 15px; /* Reduzi o espaço inferior para um visual mais compacto */
+}
+
+.form-label {
+    display: block; /* Faz o rótulo ocupar toda a largura e o input ir para a linha de baixo */
+    color: #1177FFBF;
+    font-family: 'inter-bold';
+    font-weight: 700;
+    margin-bottom: 20px; /* Espaço entre o rótulo e o campo de input */
+    font-size: 16px;
+    margin-top: 40px;
+}
+
+.form-input {
+  /* Estilo da caixa de texto */
+  width: 100%; /* Garante que o input preencha a largura total do seu container */
+  padding: 13px;
+  border: 1px solid #1177FF40;
+  border-radius: 10px; 
+  box-sizing: border-box; 
+  outline: none; 
+  box-shadow: 3px 3px 3px #1178ff48;
+}
+
+.submit-button, .password-button {
+    width: 100%;
+    padding: 13px 0px 13px 0px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #f8f8f8;
+    cursor: pointer;
+    font-size: 16 px;
+    margin-top: 10px; /* Espaço acima do botão */
+    font-family: 'inter-bold';
+    background-color: #1177FF;
+    color: white;
+    border-radius: 10px;
+    transition: transform 0.3s ease-out, background-color 0.3s ease-out;
+}
+
+.submit-button {
+  box-shadow: 3px 3px 3px#1177FF40;
+  border: #1177FF;
+}
+
+.password-button {
+  margin-top: 20px;
+  background-color: white;
+  color: #1177FF;
+  border: 1px solid #1177FF;
+}
+
+.submit-button:hover {
+    /* Desloca suavemente o botão 2 pixels para cima */
+    transform: translateY(-2px); 
+    /* Escurece a cor do fundo azul (usei um azul um pouco mais escuro) */
+    background-color: #0d60cc; 
+    box-shadow: 3px 5px 5px #1178ff60; /* Aumenta a sombra sutilmente */
+}
+
+/* ------------------------------------------- */
+/* 🎯 EFEITO HOVER NO BOTÃO "Esqueci minha Senha" (BRANCO) */
+.password-button:hover {
+    /* Desloca suavemente o botão 2 pixels para cima */
+    transform: translateY(-2px); 
+    /* Escurece o texto azul (De #1177FF para um tom mais escuro) */
+    color: #0d60cc;
+    /* Escurece a borda azul */
+    border-color: #0d60cc;
+    /* Mantém o fundo branco, se for o desejado */
+    background-color: #f0f0f0; /* Pode adicionar um fundo cinza claro para escurecer o bloco */
+}
+
+.txt-main {
+  margin: 20px 0px 35px 0px;
+  color: #1178ff93;
+  font-size: 11.3px;
+}

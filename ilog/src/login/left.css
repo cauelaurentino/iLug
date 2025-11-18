@@ -1,0 +1,33 @@
+.imgs {
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+}
+
+.celular {
+    width: 170px;
+    height: 262px;
+    position: absolute;
+    margin: 0px 300px 125px 0px;
+}
+
+.casa {
+    width: 500px;
+    height: 500px;
+}
+
+/* 📱 Media Query para Telas Pequenas 📱 */
+@media (max-width: 768px) {
+    .celular {
+        /* Reduz o tamanho e ajusta a posição para o centro da área de 250px de altura */
+        width: 120px;
+        height: 180px;
+        margin: 0px 200px 100px 0px; /* Ajuste a margem para mover a posição */
+    }
+
+    .casa {
+        /* Reduz o tamanho da casa */
+        width: 320px;
+        height: 320px;
+    }
+}

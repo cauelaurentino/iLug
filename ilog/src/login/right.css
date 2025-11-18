@@ -1,0 +1,36 @@
+header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.img-header {
+    width: 150px;
+    margin-top: 50px;
+    margin-right: 80px;
+}
+
+.txt-header {
+    color: #1177FFBF;
+    font-family: 'inter-bold';
+    font-weight: 700;
+    margin-top: 63px;
+    cursor:pointer;
+}
+
+.elements {
+  /* 🎯 NOVO: Aumenta a largura máxima para dar mais espaço ao formulário */
+  max-width: 450px; 
+  width: 90%;      
+  margin: 0 auto;  
+  padding: 20px;   
+}
+
+/*RESPONSIVIDADE*/
+@media (max-width: 768px) {
+    .elements {
+        /* Aumenta a largura máxima para preencher mais o celular */
+        max-width: 90%; 
+        /* Padding reduzido se necessário */
+        padding: 10px; 
+    }
+}

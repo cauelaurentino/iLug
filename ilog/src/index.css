@@ -1,0 +1,12 @@
+@charset "utf-8";
+
+@font-face {
+  font-family: 'inter-bold';
+  src: url(assets/fonts/inter/Inter_18pt-Bold.ttf) format('truetype');
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  font-family: sans-serif;
+}
